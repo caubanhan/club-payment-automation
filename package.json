@@ -1,0 +1,9 @@
+{
+  "name": "club-payment-automation",
+  "private": true,
+  "type": "module",
+  "description": "Automated attendance, billing and payment reconciliation for a university badminton club, built on Zalo.",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

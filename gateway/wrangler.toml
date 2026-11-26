@@ -1,0 +1,9 @@
+name = "usbc-gateway"
+main = "src/index.js"
+compatibility_date = "2024-04-01"
+
+# Không ghi đè biến bí mật vào đây!
+# Các biến bí mật sẽ được đặt an toàn thông qua lệnh:
+# npx wrangler secret put GOOGLE_SCRIPT_URL
+# npx wrangler secret put SEPAY_SECRET
+# npx wrangler secret put CLIENT_SECRET
